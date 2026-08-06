@@ -244,7 +244,7 @@ const experiences = [
         company_name: "Ngee Ann Polytechnic",
         icon: np,
         iconBg: "#ffffff",
-        date: "Apr 2023 - Present",
+        date: "Apr 2023 - May 2026",
         points: [
             "CGPA: **4.0/4.0** (Top in cohort)",
             "Awards: CSIT Gold Medal & Prize, Group-IB Prize",
@@ -285,7 +285,7 @@ const cves = [
         cvss: "8.8",
         title: "Privilege escalation via missing action authorization",
         description:
-            "An authenticated employee with a low-level permission for a mapped resource can invoke permission-management methods and modify permissions for arbitrary roles." 
+            "An authenticated employee with a low-level permission for a mapped resource can invoke permission-management methods and modify permissions for arbitrary roles.", 
         link: "https://github.com/LabRedesCefetRJ/WeGIA/security/advisories/GHSA-27h8-4v64-8v85",
     },
     {
