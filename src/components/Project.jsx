@@ -18,7 +18,7 @@ const ProjectCard = ({index, name, description, tags, image, source_link}) => {
     return (
         <motion.div
             variants={fadeIn("up", "spring", index * 0.15, 0.75)}
-            initial="hidden"
+            initial={false}
             whileInView="show"
             viewport={{once: true, amount: 0.25}}
         >
@@ -71,6 +71,7 @@ const Project = () => {
             <div className="project w-full flex">
                 <motion.div
                     variants={fadeIn("", "", 0.1, 1)}
+                    initial={false}
                     className="mt-3 w-full"
                 >
                     <ul className="tab-list">

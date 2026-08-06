@@ -269,6 +269,56 @@ const experiences = [
 
 const cves = [
     {
+        id: "CVE-2026-69188",
+        product: "WeGIA",
+        severity: "High",
+        cvss: "7.2",
+        title: "RCE via backup upload",
+        description:
+            "An authenticated user with backup-management permission can upload a crafted gzip-compressed tar archive and execute arbitrary PHP through phar:// controller inclusion.",
+        link: "https://github.com/LabRedesCefetRJ/WeGIA/security/advisories/GHSA-vxf4-mrgm-vp43",
+    },
+    {
+        id: "CVE-2026-69187",
+        product: "WeGIA",
+        severity: "High",
+        cvss: "8.8",
+        title: "Privilege escalation via missing action authorization",
+        description:
+            "An authenticated employee with a low-level permission for a mapped resource can invoke permission-management methods and modify permissions for arbitrary roles." 
+        link: "https://github.com/LabRedesCefetRJ/WeGIA/security/advisories/GHSA-27h8-4v64-8v85",
+    },
+    {
+        id: "CVE-2026-62961",
+        product: "OpenIDM",
+        severity: "High",
+        cvss: "8.6",
+        title: "Query-filter injection in authentication augmentation scripts",
+        description:
+            "A crafted upstream authenticationId can inject an additional query predicate, causing OpenIDM to adopt another managed user's identity and roles.",
+        link: "https://github.com/OpenIdentityPlatform/OpenIDM/security/advisories/GHSA-64q4-cp2r-m7rg",
+    },
+    {
+        id: "CVE-2026-62266",
+        product: "OpenIDM",
+        severity: "Medium",
+        cvss: "4.9",
+        title: "Path traversal in the maintenance archive browser",
+        description:
+            "An authenticated openidm-admin can use path traversal in the maintenance archive browser to read arbitrary files accessible to the OpenIDM process.",
+        link: "https://github.com/OpenIdentityPlatform/OpenIDM/security/advisories/GHSA-x833-9vx4-4mgq",
+    },
+    {
+        id: "CVE-2026-61787",
+        product: "OpenAM",
+        severity: "Medium",
+        cvss: "6.1",
+        title: "Open redirect in SAML2 and ID-FF IDP discovery endpoints",
+        description:
+            "The SAML2 and ID-FF identity-provider discovery endpoints redirect to unvalidated destinations, allowing unauthenticated attackers to send users from a trusted OpenAM domain to an arbitrary site.",
+        link: "https://github.com/OpenIdentityPlatform/OpenAM/security/advisories/GHSA-2pf8-52jh-5x3m",
+    },
+    {
         id: "CVE-2026-59834",
         product: "SiYuan",
         severity: "High",
