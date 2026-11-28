@@ -213,7 +213,8 @@ const experiences = [
         iconBg: "#ffffff",
         date: "Apr 2026 - Jul 2026",
         points: [
-            "Researched and developed a novel approach to automate large-scale code auditing to ensure the quality and security of software systems.",
+            "Researched and developed novel approaches for large-scale code auditing and vulnerability discovery.",
+            "Discovered 10+ security vulnerabilities in FOSS projects.",
         ],
     },
     {
@@ -224,7 +225,8 @@ const experiences = [
         date: "Mar 2025 - Mar 2026",
         points: [
             "Developed a full-stack malware analysis pipeline using `Vue.js`, `Python`, `Docker`, and Kong API Gateway, enabling automated submission, orchestration, and reporting of malware analysis workflows.",
-            "Engineered and maintained malware unpacking, deobfuscation, and decompilation tools, reducing manual analysis time by over **10x**"
+            "Engineered and maintained malware unpacking, deobfuscation, and decompilation tools, reducing manual analysis time by >10x.",
+            "Contributed malware analysis capabilities utilised in Exercise Locked Shields 2026.",
         ]
     }
     ,
